@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    #quattro{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 10vh;
+    }
+    #cinque{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      left: 50%;
+      bottom: 20%;
+      height: 30vh;
+      opacity: 0;
+      transition: opacity 3s ease-in;
+    }
+    #sei{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      left: 50%;
+      bottom: 50%;
+      height: 30vh;
+      opacity: 0;
+      transition: opacity 3s ease-in;
+    }
+    #sette{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      right: 0;
+      bottom: 50%;
+      height: 30vh;
+      opacity: 0;
+      transition: opacity 3s ease-in;
+    }
+    canvas{
+      position: absolute;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+    <div id="quattro">
+      <p>ciao</p>
+    </div>
+    <div id="cinque">
+      <p>hola</p>
+    </div>
+    <div id="sei">
+        <p>salut</p>
+    </div>
+    <div id="sette">
+      <p>Halo</p>
+    </div>
+    <canvas></canvas>
+    <script src="./structure.js"></script>
+</body>
+</html>
