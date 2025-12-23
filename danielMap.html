@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    #uno{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 10vh;
+    }
+    #due{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      left: 50%;
+      bottom: 20%;
+      height: 30vh;
+      opacity: 0;
+      transition: opacity 3s ease-in;
+    }
+    #tre{
+      border: 1px solid;
+      position: absolute;
+      z-index: 2;
+      cursor: pointer;
+      width: 20%;
+      text-align: center;
+      left: 30%;
+      bottom: 0;
+      height: 30vh;
+      opacity: 0;
+      transition: opacity 3s ease-in;
+    }
+    canvas{
+      position: absolute;
+      z-index: 0;
+    }
+    .prova{
+        position: absolute;
+        left: 20%;
+        width: 20vh;
+        height: 20vh;
+    }
+  </style>
+</head>
+<body>
+    <div id="uno">
+      <p>ciao</p>
+    </div>
+    <div id="due">
+      <p>hola</p>
+    </div>
+    <div id="tre">
+        <p>salut</p>
+    </div>
+
+    <div class="prova"></div>
+    <canvas></canvas>
+    <script src="./structure.js"></script>
+</body>
+</html>
